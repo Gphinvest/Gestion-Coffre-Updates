@@ -1,6 +1,6 @@
 {
-  "version": "2.0.15",
-  "url": "https://github.com/Gphinvest/Gestion-Coffre-Updates/releases/download/v2.0.15/Gestion_Coffre.exe",
-  "sha256": "926686351a46d7fc220bef271d2d9de24f3d14c19c00a48b471b2be89309fec0",
-  "notes": "V2.0.15 - Envoi centralisé des e-mails sans paramétrage SMTP, clôture différée sur les 7 derniers jours, amélioration de l'interface et correction de l'erreur HTTP 403."
+  "version": "2.0.16",
+  "url": "https://github.com/Gphinvest/Gestion-Coffre-Updates/releases/download/v2.0.16/Gestion_Coffre.exe",
+  "sha256": "a47fe8fc9a8a9cfec6075926b3dcdaff4fc5a75e0b5a766625a25e6974fd51db",
+  "notes": "Mise à jour bugs, Cloture du Dimanche"
 }
