@@ -1,6 +1,6 @@
 {
-  "version": "2.0.11",
-  "url": "https://github.com/Gphinvest/Gestion-Coffre-Updates/releases/download/v2.0.11/Gestion_Coffre.exe",
-  "sha256": "dac5be56cded59abdead1393896f85ef302a8f4fd0686b8ba387977ac8c74782",
-  "notes": "Version 2.0.11 - Mise à jour sécurisée sans redémarrage automatique afin d'éviter l'erreur PyInstaller python313.dll."
+  "version": "2.0.15",
+  "url": "https://github.com/Gphinvest/Gestion-Coffre-Updates/releases/download/v2.0.15/Gestion_Coffre.exe",
+  "sha256": "926686351a46d7fc220bef271d2d9de24f3d14c19c00a48b471b2be89309fec0",
+  "notes": "V2.0.15 - Envoi centralisé des e-mails sans paramétrage SMTP, clôture différée sur les 7 derniers jours, amélioration de l'interface et correction de l'erreur HTTP 403."
 }
